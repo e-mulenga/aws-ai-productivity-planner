@@ -1,0 +1,4 @@
+# Packaged into the Lambda zip by scripts/build_lambda.sh (manylinux wheels for the Lambda runtime).
+# boto3 and botocore come with the Lambda Python runtime and are not packaged.
+PyJWT==2.15.1
+cryptography==51.0.1
